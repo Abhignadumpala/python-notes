@@ -23,3 +23,6 @@ To automate work: AWS tasks (list or stop servers, clean up unused resources), r
 
 **Q6. When do you use a shell script and when Python?**
 A shell script for small jobs on Linux, like running a few commands or restarting a service. Python when the script must run on both Linux and Windows, when the program is complex, when you call APIs, or when you do a lot of data work (JSON, YAML, CSV). Bash is mainly for Linux (Windows uses PowerShell); Python runs on Linux, Windows and Mac.
+
+**Q7. Shell script vs Ansible vs Python: when do you use which?**
+Shell script for small jobs on one Linux machine. Ansible for fetching information and running system tasks (install packages, restart services, collect OS details) on many Linux and Windows machines, written in simple YAML. Python for complex tasks: lots of logic, API calls and data work. Ansible itself is written in Python, and you can write custom Ansible modules in Python.

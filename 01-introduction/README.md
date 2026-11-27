@@ -152,6 +152,28 @@ Python wins over shell scripts when:
 
 **Example:** *"Find all EC2 servers with the tag `env=dev`, stop them, and send a list of them to Slack."* This needs the AWS API, data filtering and a Slack API call, so Python is the right choice.
 
+### What about Ansible?
+
+If you only want to **fetch information or run system tasks** on many machines, **Linux and Windows**, you don't need to write Python. **Ansible** can do it. For example: check disk space, install a package, restart a service, or collect OS details from 50 servers. Ansible connects to Linux over SSH and to Windows over WinRM, and you write simple YAML instead of code.
+
+But for **complex tasks**, like a lot of logic, calling APIs or heavy data work, you need **Python**.
+
+| Tool | Best for | Example |
+|---|---|---|
+| **Shell script** | Small jobs on one Linux machine | Restart nginx, clean old log files |
+| **Ansible** | Fetching info and running system tasks on many Linux and Windows machines | Get the OS version of all servers, install packages, restart services |
+| **Python** | Complex programs, APIs, data work | Find unused AWS resources, build a cost report, send alerts to Slack |
+
+```
+   simple ◄──────────────────────────────────────────────► complex
+
+   Shell script            Ansible                    Python
+   one Linux machine       many Linux + Windows       complex logic,
+   quick commands          machines, system tasks     APIs, data work
+```
+
+**Fun fact:** Ansible itself is written in Python. When a built-in Ansible module can't do what you need, you can write your own module in Python.
+
 Many DevOps / Cloud job adverts ask for **AWS + Terraform + Python** together.
 
 **One-liner:** *DevOps engineers use Python to automate cloud and server work that is too big for a simple Bash script.*
