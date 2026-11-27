@@ -26,3 +26,25 @@ A shell script for small jobs on Linux, like running a few commands or restartin
 
 **Q7. Shell script vs Ansible vs Python: when do you use which?**
 Shell script for small jobs on one Linux machine. Ansible for fetching information and running system tasks (install packages, restart services, collect OS details) on many Linux and Windows machines, written in simple YAML. Python for complex tasks: lots of logic, API calls and data work. Ansible itself is written in Python, and you can write custom Ansible modules in Python.
+
+## 2. The print() Function
+
+### Other Questions
+
+**Q1. What does print() do?**
+It's a built-in function that shows values on the screen. No import is needed.
+
+**Q2. What is a string?**
+Text inside quotes, single `'...'` or double `"..."`. Quotes tell Python it's data (text), not code.
+
+**Q3. What is an argument?**
+The value you give to a function inside the brackets. In `print("Hi")`, `"Hi"` is the argument.
+
+**Q4. How do you print on several lines with one print()?**
+Use `\n` (new line) inside the string: `print("Line 1\nLine 2")`.
+
+**Q5. What do `sep` and `end` do?**
+`sep` sets what goes between multiple values (default a space). `end` sets what is printed after the values (default a new line `\n`). Example: `print("a", "b", sep="-", end="")` prints `a-b` and stays on the same line.
+
+**Q6. Why does every print() start on a new line?**
+Because the default `end` is `\n`. Use `end=""` to keep the next output on the same line.

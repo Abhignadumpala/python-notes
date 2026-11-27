@@ -9,6 +9,7 @@ Simple, easy Python notes for beginners, with a DevOps and cloud focus. Every to
 | # | Topic | What you learn | Lab |
 |---|---|---|---|
 | 1 | [Introduction](01-introduction/README.md) | what Python is, why it is popular, Python 2 vs 3, shell vs script, Python in DevOps | check Python, Python shell, first script |
+| 2 | [The print() Function](02-print-function/README.md) | what print() is, strings, arguments, functions, `\n` and `\t`, many values, `sep` and `end` | small server report script |
 
 **Interview questions:** [interview-questions.md](interview-questions.md)
 
@@ -43,3 +44,4 @@ python3 --version
 | `python3 --version` | shows the installed Python version |
 | `python3` | opens the interactive shell (`>>>`), `exit()` to leave |
 | `python3 file.py` | runs a Python script |
+| `print("a", "b", sep="-", end="\n")` | prints values; `sep` = between them, `end` = after them |
