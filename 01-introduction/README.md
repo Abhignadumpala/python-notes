@@ -123,9 +123,34 @@ DevOps engineers use Python to **automate boring, repeated work**.
 | Send alerts | Send a message to Slack when something fails |
 | Tools you already know | **Ansible** and the **AWS CLI** are written in Python |
 
-**Bash vs Python:**
-- **Bash:** good for short commands.
-- **Python:** better when the script gets long, or needs logic, JSON files or talking to AWS.
+### Shell script vs Python: when does Python win?
+
+**Shell scripts** (Bash) are made for Linux. They don't run on a normal Windows machine, which uses PowerShell instead. **Python** runs on **both Linux and Windows** (and Mac). You write the code once and run it anywhere.
+
+Python wins over shell scripts when:
+
+| Situation | Why Python is better |
+|---|---|
+| **You need Linux and Windows machines** | The same Python script works on both. A Bash script works only on Linux |
+| **The program is complex** | Python stays clean and readable as the code grows. Long Bash scripts get messy and hard to fix |
+| **You talk to APIs** | Python can easily call AWS, GitHub or Slack APIs and read their replies |
+| **You do a lot of data work** | Python easily reads, filters, sorts and changes data (JSON, YAML, CSV, lists). Bash needs extra tools like `jq`, `awk` or `sed` |
+
+```
+ Shell script (Bash)                  Python
+ ┌─────────────────────────┐          ┌──────────────────────────────┐
+ │ ✅ Linux                │          │ ✅ Linux  ✅ Windows  ✅ Mac │
+ │ ❌ Windows              │          │                              │
+ │ Good for: short command │          │ Good for: complex programs,  │
+ │ jobs, quick automation  │          │ APIs, data work              │
+ └─────────────────────────┘          └──────────────────────────────┘
+```
+
+**Simple rule:**
+- **Small job on Linux** (run a few commands, restart a service) → **shell script**.
+- **Big job, both Linux and Windows, APIs or data** → **Python**.
+
+**Example:** *"Find all EC2 servers with the tag `env=dev`, stop them, and send a list of them to Slack."* This needs the AWS API, data filtering and a Slack API call, so Python is the right choice.
 
 Many DevOps / Cloud job adverts ask for **AWS + Terraform + Python** together.
 

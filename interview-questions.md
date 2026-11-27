@@ -21,5 +21,5 @@ Save the code in a file ending with `.py` and run `python3 file.py`.
 **Q5. Why do DevOps engineers use Python?**
 To automate work: AWS tasks (list or stop servers, clean up unused resources), reading JSON/YAML config files and sending alerts. Tools like Ansible and the AWS CLI are written in Python.
 
-**Q6. When do you use Bash and when Python?**
-Bash for short command scripts. Python when the script gets bigger, or needs logic, JSON/YAML or calls to AWS and other APIs.
+**Q6. When do you use a shell script and when Python?**
+A shell script for small jobs on Linux, like running a few commands or restarting a service. Python when the script must run on both Linux and Windows, when the program is complex, when you call APIs, or when you do a lot of data work (JSON, YAML, CSV). Bash works only on Linux; Python runs on Linux, Windows and Mac.
