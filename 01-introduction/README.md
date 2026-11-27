@@ -9,7 +9,7 @@ What Python is, why we use it in DevOps, and how to run your first Python code.
 | **Part 1: Concepts** | what Python is · why it is popular · Python 2 vs 3 · shell vs script · Python in DevOps |
 | **Part 2: Lab** | check Python · try the Python shell · write and run your first script · exercises |
 
-[← Back to all topics](../README.md)
+[← Back to all topics](../README.md) · Next: [2. The print() Function →](../02-print-function/README.md)
 
 ## Table of Contents
 
@@ -331,4 +331,4 @@ Try them yourself first, then check the answers.
 - In a script, use **`print()`** to show output.
 - In DevOps, Python is used to **automate AWS, servers and config files**.
 
-[← Back to all topics](../README.md)
+[← Back to all topics](../README.md) · Next: [2. The print() Function →](../02-print-function/README.md)
