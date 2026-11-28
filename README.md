@@ -10,6 +10,13 @@ Simple, easy Python notes for beginners, with a DevOps and cloud focus. Every to
 |---|---|---|---|
 | 1 | [Introduction](01-introduction/README.md) | what Python is, why it is popular, Python 2 vs 3, shell vs script, Python in DevOps | check Python, Python shell, first script |
 | 2 | [The print() Function](02-print-function/README.md) | what print() is, strings, arguments, functions, `\n` and `\t`, many values, `sep` and `end` | small server report script |
+| 3 | [Variables and Keywords](03-variables-and-keywords/README.md) | variables, naming rules, scope (local vs global), keywords | web server config |
+| 4 | [Data Types and Numbers](04-data-types-and-numbers/README.md) | main data types, `type()`, converting types, int and float, number operators | disk usage calculator |
+| 5 | [Strings](05-strings/README.md) | joining, index and slicing, string methods, `in`, f-strings, immutable | parse a log line |
+| 6 | [Operators](06-operators/README.md) | arithmetic, assignment, comparison, logical, membership, identity, bitwise, precedence | server health check |
+| 7 | [if, elif, else](07-if-elif-else/README.md) | decisions, indentation, combining conditions, truthy/falsy | CPU alert, settings per environment |
+
+**Coming next:** 8. Lists and tuples · 9. Loops · 10. Dictionaries and sets · 11. Functions, modules, packages and virtual environments · 12. List comprehensions and `__main__` · 13. Environment variables and command-line arguments · 14. Regular expressions · 15. File operations · 16. AWS automation with boto3 · 17. REST APIs with requests (GitHub, Jira) · 18. Flask API project (GitHub → Jira)
 
 **Interview questions:** [interview-questions.md](interview-questions.md)
 

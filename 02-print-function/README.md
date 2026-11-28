@@ -9,7 +9,7 @@ How to show output on the screen with `print()`: printing text, many lines, many
 | **Part 1: Concepts** | what print() is · parts of a print line · what a function is · how Python runs a function · new lines (`\n`) · many values · `sep` · `end` |
 | **Part 2: Lab** | print text · print many lines · use `sep` and `end` · a small server report · exercises |
 
-[← Back to all topics](../README.md) · Previous: [1. Introduction](../01-introduction/README.md)
+[← Back to all topics](../README.md) · Previous: [1. Introduction](../01-introduction/README.md) · Next: [3. Variables and Keywords →](../03-variables-and-keywords/README.md)
 
 ## Table of Contents
 
@@ -432,4 +432,4 @@ This is the kind of output a real DevOps script prints after checking servers. L
 - **`sep`** changes what goes **between** values (default space).
 - **`end`** changes what goes **at the end** (default new line). `end=""` keeps the next print on the same line.
 
-[← Back to all topics](../README.md) · Previous: [1. Introduction](../01-introduction/README.md)
+[← Back to all topics](../README.md) · Previous: [1. Introduction](../01-introduction/README.md) · Next: [3. Variables and Keywords →](../03-variables-and-keywords/README.md)
